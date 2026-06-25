@@ -6,6 +6,10 @@ A basic project repository.
 
 This repository contains the foundational structure for the project.
 
+## Contributors
+
+- annie
+
 ## Getting Started
 
 To get started, clone this repository and explore the contents.
